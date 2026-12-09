@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any, Literal
 
 from docx.shared import Mm, RGBColor
-from docxtpl import DocxTemplate, InlineImage, RichText  # type: ignore[import-untyped]
+from docform import DocxTemplate, InlineImage, RichText  # type: ignore[import-untyped]
 
 from posiq.adapters.export.branding import AgencyBrandKit
 from posiq.adapters.export.diferencial import (
